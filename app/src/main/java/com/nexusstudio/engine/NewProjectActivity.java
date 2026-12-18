@@ -435,7 +435,7 @@ public class NewProjectActivity extends AppCompatActivity {
             boolean ok = ProjectGenerator.createWeb(this, projectName);
             runOnUiThread(() -> {
                 if (ok) {
-                    NexusToast.success(this, "สร้าง "" + projectName + "" สำเร็จ");
+                    NexusToast.success(this, "สร้าง \"" + projectName + "\" สำเร็จ");
                     Intent intent = new Intent(this, MainActivity.class);
                     intent.putExtra("projectName", projectName);
                     startActivity(intent);
@@ -453,7 +453,7 @@ public class NewProjectActivity extends AppCompatActivity {
             boolean ok = ProjectGenerator.createGame(this, projectName);
             runOnUiThread(() -> {
                 if (ok) {
-                    NexusToast.success(this, "สร้างเกม "" + projectName + "" สำเร็จ");
+                    NexusToast.success(this, "สร้างเกม \"" + projectName + "\" สำเร็จ");
                     Intent intent = new Intent(this, MainActivity.class);
                     intent.putExtra("projectName", projectName);
                     startActivity(intent);
