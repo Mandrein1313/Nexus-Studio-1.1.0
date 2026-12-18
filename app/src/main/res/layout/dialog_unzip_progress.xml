@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@drawable/bg_dialog_rounded">
+
+    <TextView
+        android:id="@+id/tvUnzipTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="กำลังแตกไฟล์ ZIP"
+        android:textColor="#C0CAF5"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvUnzipProject"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:textColor="#A9B1D6"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/tvUnzipStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="กำลังคัดลอกและแตกไฟล์..."
+        android:textColor="#565F89"
+        android:textSize="13sp" />
+
+    <ProgressBar
+        android:id="@+id/progressUnzip"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:max="100"
+        android:progress="0"
+        android:progressTint="#7AA2F7"
+        android:progressBackgroundTint="#292E42" />
+
+    <TextView
+        android:id="@+id/tvUnzipPercent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:gravity="end"
+        android:text="0%"
+        android:textColor="#7AA2F7"
+        android:textSize="13sp"
+        android:textStyle="bold" />
+</LinearLayout>
